@@ -149,7 +149,7 @@ scaled = np.int16(signal/np.max(np.abs(signal)) * 32767)
 write("10Hz_monaural_beat.wav", fs, scaled)
 ```
 
-In this example, the resulting audio (`10Hz_monaural_beat.wav`) would be a 200 Hz tone that rises and falls in volume 10 times per second (thus, an isochronic/monaural 10 Hz beat). If you listened, you’d hear a steady “wwa wwa wwa” pulsing. An EEG recording during playback would likely show enhanced 10 Hz activity, demonstrating auditory entrainment in action.
+In this example, the resulting audio (`10Hz_monaural_beat.wav`) would be a 200 Hz tone that rises and falls in volume 10 times per second (thus, an isochronic/monaural 10 Hz beat). If you listened, you’d hear a steady “wwa wwa wwa” pulsing. Hearing the pulse demonstrates the rhythm in the sound. A change in a listener’s EEG and a clinical benefit are separate claims, each requiring its own evidence.
 
 #### Hear the difference
 
