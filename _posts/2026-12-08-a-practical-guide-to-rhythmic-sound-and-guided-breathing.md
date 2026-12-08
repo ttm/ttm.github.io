@@ -30,6 +30,8 @@ Many of us need something between silence, a music playlist and another guided m
 
 Pick a moment you can repeat. Start the session yourself, keep the volume comfortably low and breathe naturally rather than forcing a particular pace. Stereo headphones are useful for binaural beats; speakers can suit other types of sound. Avoid listening while driving or doing anything that needs undivided attention. Stop if the experience feels uncomfortable.
 
+**Not sure which session or plan to choose?** Use the [interactive session finder and Premium cost calculator](/tools/biosyncare-session-finder/).
+
 ## A seven-day experiment for everyday life
 
 This is a personal routine, not a treatment protocol or a controlled experiment.
