@@ -1,14 +1,20 @@
 ---
-layout: post
+layout: article
 title: "How can we describe personalized rhythmic auditory stimulation reproducibly?"
 date: 2026-12-08 00:01:00 +0100
+author: Renato Fabbri
+lang: en
+tags:
+  - SSTIM
+  - neuroscience
+  - reproducibility
 description: "A runnable Python example of source-linked experimental metadata, inspired by a published auditory stimulation study and the open SSTIM vocabulary."
 permalink: /2026/12/08/personalized-auditory-stimulation-sstim-example.html
 ---
 
 A stimulus description should make the difference between the intended intervention, its implementation, and what was actually measured explicit. In particular, a reported rhythmic frequency is not necessarily an audio carrier frequency.
 
-A useful case is the study by Gómez-Lombardi and colleagues ([paper](https://doi.org/10.1098/rspb.2025.1857), [public data record](https://doi.org/10.5061/dryad.t76hdr8dm)). Its published description distinguishes personalized rhythmic auditory stimulation, a non-personalized rhythmic condition, non-rhythmic auditory stimulation, and a control condition. These distinctions matter for reproducibility.
+A useful case is the study by Gómez-Lombardi and colleagues ([paper](https://doi.org/10.1098/rspb.2025.1857), [public data record](https://doi.org/10.5061/dryad.t76hdr8dm)). Its published description distinguishes clicks at individual theta frequency, clicks slightly faster than individual theta, a fixed 2 Hz click control, and a non-rhythmic control. These distinctions matter for reproducibility.
 
 ## Try the example
 
@@ -18,6 +24,10 @@ Download the file from GitHub and run it with Python 3. Use its command-line hel
 
 ```sh
 python prado_ras_condition_audit.py --help
+python prado_ras_condition_audit.py --self-test
+python prado_ras_condition_audit.py
+# Illustrative duration supplied by the caller, not a recovered trial measurement:
+python prado_ras_condition_audit.py --condition fixed --duration 2 --turtle
 ```
 
 The example distinguishes source-supported facts from parameters that require explicit input. Unknown delivery details remain unknown instead of being silently assigned nominal values. No audio is played or generated.
