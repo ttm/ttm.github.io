@@ -1,0 +1,77 @@
+---
+layout: page
+title: "Free BioSynCare session finder and Premium cost calculator"
+description: "Choose a free rhythmic sound or guided breathing session for focus, relaxation, meditation or winding down. Compare BioSynCare Free and Premium listening plans."
+lang: en
+permalink: /tools/biosyncare-session-finder/
+comments: false
+---
+<p>Find a starting session for your day and compare listening plans. This page is a simple guide from BioSynCare's founder, not an independent review or a medical assessment. It never plays sound automatically or collects your answers.</p>
+<p><a href="https://biosyncare.com/?utm_source=ttm_blog&amp;utm_medium=referral&amp;utm_campaign=session_finder"><strong>Open BioSynCare free now</strong></a> (no account or payment card needed for a free browser session).</p>
+
+<form id="bsc-finder" style="border:1px solid currentColor;border-radius:.7rem;padding:1rem;max-width:36rem;">
+  <label for="bsc-goal"><strong>What would you like to do?</strong></label>
+  <select id="bsc-goal" style="display:block;width:100%;margin:.35rem 0 1rem;padding:.5rem;">
+    <option value="relaxation">Take a quiet break</option>
+    <option value="focus">Prepare for focused work or study</option>
+    <option value="sleep">Wind down before bedtime</option>
+    <option value="meditation">Follow a contemplative practice</option>
+    <option value="creativity">Make space for creative work</option>
+  </select>
+  <label for="bsc-lang"><strong>Language of BioSynCare</strong></label>
+  <select id="bsc-lang" style="display:block;width:100%;margin:.35rem 0 1rem;padding:.5rem;">
+    <option value="en">English</option><option value="it">Italiano</option><option value="pt">Português</option><option value="es">Español</option>
+  </select>
+  <label for="bsc-months"><strong>How many months would you expect to subscribe in the next year, if you choose Premium?</strong></label>
+  <select id="bsc-months" style="display:block;width:100%;margin:.35rem 0 1rem;padding:.5rem;">
+    <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option>
+  </select>
+  <fieldset style="margin:0 0 1rem;padding:.65rem;">
+    <legend><strong>Would you want more than the free tier?</strong></legend>
+    <label style="display:block;"><input id="bsc-unlimited" type="checkbox"> Listen beyond 15 minutes a day or choose my own session length</label>
+    <label style="display:block;"><input id="bsc-ai" type="checkbox"> Create personalized sessions with Seraphony AI or host shared sessions</label>
+  </fieldset>
+  <p><strong id="bsc-recommendation" role="status" aria-live="polite">Start free. No subscription is necessary to try the catalogue.</strong></p>
+  <p id="bsc-cost">Monthly: €119.88 for 12 months. Yearly: €89.99.</p>
+  <p><a id="bsc-start" href="https://biosyncare.com/relaxation?utm_source=ttm_blog&amp;utm_medium=referral&amp;utm_campaign=session_finder" style="display:inline-block;padding:.6rem .9rem;border:1px solid currentColor;border-radius:.45rem;"><strong>Try relaxation sessions free</strong></a></p>
+  <p><small>To buy Premium, open BioSynCare and choose Premium in the app. No payment is taken on this page.</small></p>
+</form>
+<script>
+(function () {
+  "use strict";
+  const byId = id => document.getElementById(id);
+  const goals = {relaxation:"relaxation",focus:"focus",sleep:"sleep",meditation:"meditation",creativity:"creativity"};
+  const locales = new Set(["en","it","pt","es"]);
+  const calc = (months,needsPremium) => {
+  const monthlyCents = 999 * months, annualCents = 8999;
+  return {monthlyCents,annualCents,choice:!needsPremium?"free":monthlyCents<=annualCents?"monthly":"annual"};
+};
+  const euro = new Intl.NumberFormat("en-IE",{style:"currency",currency:"EUR"});
+  function update() {
+    const goal = goals[byId("bsc-goal").value] || "relaxation";
+    const lang = byId("bsc-lang").value;
+    const months = Number(byId("bsc-months").value);
+    const premium = byId("bsc-unlimited").checked || byId("bsc-ai").checked;
+    const plan = calc(months,premium);
+    const link = byId("bsc-start");
+    const prefix = locales.has(lang) && lang !== "en" ? "/" + lang : "";
+    const url = new URL("https://biosyncare.com" + prefix + "/" + goal);
+    url.searchParams.set("utm_source","ttm_blog");
+    url.searchParams.set("utm_medium","referral");
+    url.searchParams.set("utm_campaign","session_finder");
+    url.searchParams.set("utm_content",goal + "_" + lang);
+    link.href = url.toString();
+    link.textContent = "Try " + goal + " sessions free";
+    byId("bsc-cost").textContent = "Monthly for " + months + " month" + (months === 1 ? "" : "s") + ": " + euro.format(plan.monthlyCents/100) + ". Yearly: " + euro.format(plan.annualCents/100) + ".";
+    byId("bsc-recommendation").textContent = plan.choice === "free" ? "Start free. You do not need Premium for these needs." : plan.choice === "annual" ? "Try free first. If you decide to subscribe, yearly costs less than the selected number of monthly payments." : "Try free first. If you decide to subscribe, monthly costs less for the selected number of months.";
+  }
+  const form = byId("bsc-finder");
+  form.addEventListener("change",update);
+  form.addEventListener("submit",event => event.preventDefault());
+  update();
+})();
+</script>
+<h2>Try first; subscribe only if you want more</h2>
+<p>BioSynCare's current web version offers the session catalogue and 15 minutes of listening per day free. Premium provides unlimited listening, selectable duration, Seraphony AI and the ability to host shared rooms. The web prices used for these comparisons are €9.99 monthly and €89.99 yearly, recorded on 8 December 2026. A €199.99 lifetime option is also listed; the calculator does not compare it with recurring plans because its suitability depends on longer-term use and terms. Check current prices at checkout; native store prices or older app versions may differ.</p>
+<p>Keep listening volume comfortable, follow breathing guidance without strain, and never use rhythmic stimulation while driving. BioSynCare is for wellness, not diagnosis or treatment. If you have epilepsy, seizure-related conditions or other relevant medical concerns, consult a clinician before using rhythmic stimulation. <a href="https://biosyncare.com/support">Read BioSynCare's safety and support information</a>.</p>
+<p><a href="/2026/12/08/free-guided-breathing-rhythmic-sound-routine.html">Read the seven-day free listening guide</a>.</p>
