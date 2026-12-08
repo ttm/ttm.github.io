@@ -12,7 +12,7 @@ tags:
     technology,
   ]
 published: true
-description: "An introduction to sensory stimulation and audiovisual entrainment (AVE): how rhythmic light and sound can synchronize brainwaves and guide the brain into specific states."
+description: "Hear how a pulse built into a tone differs from a binaural beat. Two short audio examples demonstrate amplitude modulation and stereo channel separation."
 ---
 
 **Table of Contents**
@@ -149,7 +149,25 @@ scaled = np.int16(signal/np.max(np.abs(signal)) * 32767)
 write("10Hz_monaural_beat.wav", fs, scaled)
 ```
 
-In this example, the resulting audio (`10Hz_monaural_beat.wav`) would be a 200 Hz tone that rises and falls in volume 10 times per second (thus, an isochronic/monaural 10 Hz beat). If you listened, you’d hear a steady “wwa wwa wwa” pulsing. An EEG recording during playback would likely show enhanced 10 Hz activity, demonstrating auditory entrainment in action.
+In this example, the resulting audio (`10Hz_monaural_beat.wav`) would be a 200 Hz tone that rises and falls in volume 10 times per second (thus, an isochronic/monaural 10 Hz beat). If you listened, you’d hear a steady “wwa wwa wwa” pulsing. Hearing the pulse demonstrates the rhythm in the sound. A change in a listener’s EEG and a clinical benefit are separate claims, each requiring its own evidence.
+
+#### Hear the difference
+
+Start at a low volume. Each clip lasts six seconds.
+
+**Amplitude-pulsed tone.** A 220 Hz tone rises and falls in volume seven times per second. The pulse is part of the recording, so you can hear it through a single speaker.
+
+<audio controls preload="none" aria-label="Amplitude-pulsed tone" src="{{ '/assets/sensory-stimulation/amplitude-pulse.wav' | relative_url }}">
+  <a href="{{ '/assets/sensory-stimulation/amplitude-pulse.wav' | relative_url }}">Download the amplitude-pulsed tone (WAV)</a>
+</audio>
+
+**Stereo binaural beat.** The left channel plays a steady 216.5 Hz tone and the right plays a steady 223.5 Hz tone. Stereo headphones keep the tones separate, one per ear. Listen for a subtle beat at their 7 Hz difference.
+
+<audio controls preload="none" aria-label="Stereo binaural beat" src="{{ '/assets/sensory-stimulation/binaural-beat.wav' | relative_url }}">
+  <a href="{{ '/assets/sensory-stimulation/binaural-beat.wav' | relative_url }}">Download the stereo binaural beat (WAV)</a>
+</audio>
+
+The [generation script]({{ '/assets/sensory-stimulation/generate.py' | relative_url }}) adapts the [sensory stimulation example from `music` 2.3.0](https://github.com/ttm/music/blob/v2.3.0/examples/sensory_stimulation.py). To hear rhythmic sound layered with a breathing guide, play the [public BioSynCare preview](https://biosyncare.com/#landing-how-it-works).
 
 ### 4.2 Visual Entrainment Methods
 
