@@ -1,0 +1,19 @@
+{%- comment -%}
+  BioSynCare box at the end of a post (see _layouts/post.html for which posts get it).
+  Links carry UTM tags, campaign post_cta and content the post's slug, so BioSynCare's
+  analytics and the Play Console show which posts send readers. App Store links have
+  none: Apple's campaign links need the provider token from App Store Connect.
+{%- endcomment -%}
+{%- assign bsc_utm = "utm_source=ttm_blog&amp;utm_medium=referral&amp;utm_campaign=post_cta&amp;utm_content=" | append: page.slug -%}
+{%- assign bsc_play = "utm_source%3Dttm_blog%26utm_medium%3Dreferral%26utm_campaign%3Dpost_cta%26utm_content%3D" | append: page.slug -%}
+<aside class="product-note" aria-labelledby="product-note-title">
+  <p class="product-note-title" id="product-note-title">Try BioSynCare</p>
+  <p>I develop <a href="https://biosyncare.com/?{{ bsc_utm }}">BioSynCare</a>, an app for guided breathing and rhythmic sound: binaural and monaural beats, isochronic tones and soundscapes. You can start a free session in your browser, with no account or payment card.</p>
+  <ul class="product-note-links">
+    <li><a class="product-note-primary" href="https://biosyncare.com/?{{ bsc_utm }}">Start a free session</a></li>
+    <li><a href="{{ '/tools/biosyncare-session-finder/' | relative_url }}">Find a session or compare plans</a></li>
+    <li><a href="https://apps.apple.com/app/id6754856451">App Store</a></li>
+    <li><a href="https://play.google.com/store/apps/details?id=com.biosyncare.app&amp;referrer={{ bsc_play }}">Google Play</a></li>
+  </ul>
+  <p class="product-note-small">BioSynCare is for wellness, not diagnosis or treatment. If you have epilepsy or a seizure-related condition, read the <a href="https://biosyncare.com/support?{{ bsc_utm }}">safety information</a> and talk to a clinician before using rhythmic stimulation.</p>
+</aside>

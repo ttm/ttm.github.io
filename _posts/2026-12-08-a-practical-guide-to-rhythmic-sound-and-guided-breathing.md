@@ -12,6 +12,8 @@ tags:
 lang: en
 comments: true
 published: true
+# This post has its own BioSynCare links; no box at the end.
+biosyncare_cta: false
 permalink: /2026/12/08/free-guided-breathing-rhythmic-sound-routine.html
 ---
 

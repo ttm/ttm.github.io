@@ -3,6 +3,7 @@ title: "Silencing the Mind"
 layout: post
 date: 2025-08-08
 categories: mindfulness
+biosyncare_cta: true
 description: "Evidence-based practices and wisdom from many traditions for quieting mental chatter: quick techniques for immediate relief, long-term disciplines, scientific models of mental noise, and spiritual and technological approaches."
 ---
 

@@ -39,6 +39,18 @@ layout: default
     {{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
   </div>
 
+  {%- comment -%}
+    BioSynCare box: on English posts tagged sensory-stimulation or BioSynCare, and on
+    posts with biosyncare_cta: true. biosyncare_cta: false hides it.
+  {%- endcomment -%}
+  {%- assign bsc_tags = page.tags | join: "|" | downcase | prepend: "|" | append: "|" -%}
+  {%- assign bsc_lang = page.lang | default: site.lang -%}
+  {%- if page.biosyncare_cta != false and bsc_lang == "en" -%}
+    {%- if page.biosyncare_cta or bsc_tags contains "|sensory-stimulation|" or bsc_tags contains "|biosyncare|" %}
+  {% include biosyncare-cta.html %}
+    {%- endif -%}
+  {%- endif %}
+
   {%- if page.previous or page.next %}
   <nav class="post-nav" aria-label="More posts">
     {%- if page.previous %}

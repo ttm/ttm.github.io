@@ -3,17 +3,21 @@
 - title: BioSynCare
   kind: App for iOS, Android and the web
   icon: biosyncare
-  url: https://biosyncare.com
+  # UTM tags as in the posts: BioSynCare's analytics and the Play Console show
+  # visits from this card as campaign homepage_projects.
+  url: https://biosyncare.com/?utm_source=ttm_blog&utm_medium=referral&utm_campaign=homepage_projects
   description: >-
     Evidence-informed audiovisual sessions for everyday wellness: binaural and
     monaural beats, isochronic tones, guided breathing and Martigli waves.
   links:
     - label: biosyncare.com
-      url: https://biosyncare.com
+      url: https://biosyncare.com/?utm_source=ttm_blog&utm_medium=referral&utm_campaign=homepage_projects
+    - label: Find a session
+      url: /tools/biosyncare-session-finder/
     - label: App Store
       url: https://apps.apple.com/app/id6754856451
     - label: Google Play
-      url: https://play.google.com/store/apps/details?id=com.biosyncare.app
+      url: https://play.google.com/store/apps/details?id=com.biosyncare.app&referrer=utm_source%3Dttm_blog%26utm_medium%3Dreferral%26utm_campaign%3Dhomepage_projects
 
 - title: SSTIM
   kind: Open standard · W3C Community Group
@@ -48,6 +52,8 @@
       url: https://github.com/ttm/music
     - label: MASS
       url: https://github.com/ttm/mass
+    - label: Sponsor
+      url: https://github.com/sponsors/ttm
 
 - title: Social data & networks
   kind: Research software · doctoral work

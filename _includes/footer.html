@@ -8,6 +8,9 @@
     <div class="footer-social">
       {% include social-links.html %}
       <p class="footer-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      {%- if site.sponsor_url %}
+      <p class="footer-support"><a href="{{ site.sponsor_url }}">Support my open work on GitHub Sponsors</a></p>
+      {%- endif %}
     </div>
   </div>
 </footer>

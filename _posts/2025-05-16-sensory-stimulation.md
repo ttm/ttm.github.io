@@ -12,6 +12,7 @@ tags:
     technology,
   ]
 published: true
+biosyncare_cta: true
 description: "Hear how a pulse built into a tone differs from a binaural beat. Two short audio examples demonstrate amplitude modulation and stereo channel separation."
 ---
 

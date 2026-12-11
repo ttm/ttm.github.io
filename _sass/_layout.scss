@@ -983,6 +983,46 @@
   }
 }
 
+/* BioSynCare box at the end of some posts (_includes/biosyncare-cta.html) */
+.product-note {
+  margin: 2.5rem 0 0;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  line-height: 1.55;
+
+  p {
+    margin: 0 0 0.6rem;
+  }
+}
+
+.product-note-title {
+  font-weight: 650;
+}
+
+.product-note-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.product-note-primary {
+  font-weight: 650;
+}
+
+.product-note .product-note-small {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .post-nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1248,6 +1288,10 @@
 
 .footer-email {
   margin: 0;
+}
+
+.footer-support {
+  margin: 0.35rem 0 0;
 }
 
 .social-links {
