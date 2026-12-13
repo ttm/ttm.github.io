@@ -55,7 +55,7 @@ BioSynCare is for wellness, not diagnosis or treatment. If you have epilepsy, se
 
 ## When is BioSynCare Premium worth it?
 
-The current web version provides access to the session catalogue and 15 minutes of listening per day on the free tier. Premium is useful when you want to listen for longer or more often, choose your session duration, generate personalized sessions with Seraphony AI, or host shared sessions.
+*Updated 13 December 2026.* Since 12 December the free tier gives you a selection of sessions with no daily time limit, and you can host one shared session a day. Premium is useful when you want the full session catalogue, the noise layer and every soundscape, personalized sessions generated with Seraphony AI, or to host shared sessions without the daily limit.
 
 | Web plan | Price |
 | --- | --- |
