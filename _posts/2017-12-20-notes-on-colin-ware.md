@@ -2,6 +2,7 @@
 layout: post
 title:  "Notes on the book Information Visualization: perception for design"
 categories: research
+description: "Reading notes on the preface and first chapter of Information Visualization: Perception for Design, by Colin Ware (third edition)."
 comments: true
 published: true
 ---

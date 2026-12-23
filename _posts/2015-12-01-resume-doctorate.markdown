@@ -2,6 +2,7 @@
 layout: post
 title:  "Doctorate final steps?"
 categories: doc plan
+description: "The steps left to finish a doctorate in December 2015: two articles on social networks to merge, reports to end, and a ten-day plan."
 comments: true
 published: true
 ---

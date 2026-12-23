@@ -2,6 +2,7 @@
 layout: post
 title:  "Vim .swp and .swo and .swn files"
 categories: research
+description: "What Vim's .swp, .swo and .swn files are for, and how to recover or discard the changes they hold."
 comments: true
 published: true
 ---

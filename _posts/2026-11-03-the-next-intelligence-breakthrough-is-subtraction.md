@@ -5,6 +5,7 @@ date: 2026-11-03 12:00:00 +0100
 author: Renato Fabbri
 description: "AI makes creation cheap, but understanding remains scarce. Why the next frontier may be verified simplification, from coding agents and context management to human perception and civilization."
 excerpt: "The next breakthrough may be knowing what can disappear without losing what matters. An exploration of AI agents, complexity, sensory bottlenecks, and the economics of understanding."
+image: /assets/subtraction-intelligence-cover.png
 tags:
   - artificial-intelligence
   - agents

@@ -2,6 +2,7 @@
 layout: post
 title:  "Articles written and to be written"
 categories: research
+description: "A list of article ideas and drafts on sound and music, networks, text, ontologies and linked data, gathered from many repositories and notes."
 comments: true
 published: true
 ---

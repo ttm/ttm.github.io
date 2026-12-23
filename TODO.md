@@ -30,22 +30,15 @@ mention each other, and the site's repository has a newer article, dated 12 Dece
 note at the top of the post that points to both. Decide whether Orthopolity also gets a card in
 `_data/projects.yml`.
 
-### Show the subtraction article's cover in link previews
-
-`assets/subtraction-intelligence-cover.png` exists, but links to the article show the site's default
-image. Add `image: /assets/subtraction-intelligence-cover.png` to the front matter of
-`_posts/2026-11-03-the-next-intelligence-breakthrough-is-subtraction.md`.
-
 ### Remove the HTTPS redirect script
 
 The first script in `_includes/head.html` moves plain-HTTP visits to HTTPS, and its comment says that
 "Enforce HTTPS" is off. It is on now, and the server redirects those visits itself. Delete the script.
 
-### Write descriptions for six old posts
+### Mark the Lappis slides as Portuguese
 
-These have no `description`, and their previews show a stray first line or the site's own description:
-`2015-12-01-resume-doctorate`, `2017-05-03-presentation2`, `2017-09-11-list-of-articles`,
-`2017-11-02-vim-swp-swo`, `2017-12-20-notes-on-colin-ware` and `2018-10-06-lappis-presentation`.
+The slides in `_posts/2018-10-06-lappis-presentation.md` are in Portuguese, but the homepage lists them
+like an English post. Add `lang: pt` to the front matter.
 
 ## Clean up
 
