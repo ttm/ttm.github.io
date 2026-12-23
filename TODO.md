@@ -30,11 +30,6 @@ mention each other, and the site's repository has a newer article, dated 12 Dece
 note at the top of the post that points to both. Decide whether Orthopolity also gets a card in
 `_data/projects.yml`.
 
-### Remove the HTTPS redirect script
-
-The first script in `_includes/head.html` moves plain-HTTP visits to HTTPS, and its comment says that
-"Enforce HTTPS" is off. It is on now, and the server redirects those visits itself. Delete the script.
-
 ### Mark the Lappis slides as Portuguese
 
 The slides in `_posts/2018-10-06-lappis-presentation.md` are in Portuguese, but the homepage lists them
