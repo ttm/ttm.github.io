@@ -2,7 +2,11 @@
 
 Jekyll site built by GitHub Pages from `master`. Commit and push directly to
 `master` (no pull requests). Pull first: posts are also published from other
-machines. See `README.md` for the layout of the repository.
+machines, and workflows push commits too. See `README.md` for the layout of the
+repository.
+
+`TODO.md` lists the open tasks. Delete a task in the commit that finishes it,
+and add problems you find but don't fix.
 
 ## Writing a post
 
@@ -24,14 +28,22 @@ published: true
 ---
 ```
 
+- Set `date` to the time of publishing, with Rome's offset: `+0100` in winter,
+  `+0200` in summer. The wrong offset near midnight changes the day in the URL.
+  A post dated in the future stays off the site until the first push after that
+  time. To hold a post back, use `published: false`.
 - Always write a `description`; without one, previews show the first paragraph.
-- `tags` must be a YAML list. Homepage topics come from tags (see `_data/topics.yml`).
+- `tags` must be a YAML list. Homepage topics come from tags (see
+  `_data/topics.yml`), so reuse the tags of recent posts where they fit.
 - Never change the `date` or URL of a published post. If a URL must change, add
   `redirect_from:` with the old path.
 - Do not add a hand-written table of contents; long posts get one automatically.
 - Posts get a comments section backed by GitHub Discussions (see `README.md`);
   `comments: false` hides it. Never rename a published post's file: comments
   are matched to posts by the file's path.
+- Posts tagged `sensory-stimulation` or `BioSynCare` end with a BioSynCare box;
+  `biosyncare_cta: false` removes it. Before linking to biosyncare.com or
+  mentioning its plans or prices, read "BioSynCare links" in `README.md`.
 
 ## Math
 
@@ -53,8 +65,17 @@ If a post reaches `master` with them anyway, the "Check posts" workflow converts
 them and pushes the fix as a commit by `github-actions[bot]`, so pull before your
 next change.
 
+## Other files
+
+Jekyll publishes new files and folders at the root. Add documents and scripts
+that don't belong on the site to `exclude` in `_config.yml`.
+
 ## Checking the site
 
 ```sh
 bundle exec jekyll serve --livereload   # http://localhost:4000
+gh run list --workflow pages-build-deployment --limit 3   # after pushing
 ```
+
+A build takes about a minute. One marked `cancelled` was replaced by a newer
+push, so look at the newest.
