@@ -23,19 +23,6 @@ Write it, or set `published: false`.
 
 ## Improve
 
-### Tag the remaining BioSynCare links
-
-Five links reach biosyncare.com without UTM tags, so its analytics can't tell where those visits come
-from. They are in the `intro` of `_config.yml` and in the text of these posts:
-
-- `_posts/2025-05-16-sensory-stimulation.md` (put the tags before the `#`)
-- `_posts/2026-10-15-the-sensory-singularity.md`
-- `_posts/2026-10-19-living-long-enough-to-reach-the-singularity.md`
-- `_posts/2026-10-19-the-sensory-side-of-an-open-ended-life.md`
-
-Use the format in "BioSynCare links" in `README.md`, with a new campaign for links inside a text, and
-add the campaign to that section. Entries in reference lists can stay as they are.
-
 ### Connect the Orthopolity post to its site (Renato)
 
 `_posts/2024-08-14-power.md` and [ttm.github.io/orthopolity](https://ttm.github.io/orthopolity/) don't

@@ -149,7 +149,7 @@ An especially important distinction is between **state regulation** and **trait 
 
 ## 5. What can we say specifically about BioSynCare today?
 
-[BioSynCare](https://biosyncare.com/) is an operating sensory-stimulation platform available through web, iOS, and Android. It combines structured sound, guided breathing, visual guidance, optional soundscapes, and AI-assisted personalization through Seraphony. People can choose prepared experiences or request sessions adapted to their goals and preferences. Breathing pacing is under user control; preset-level breathing intent should not be confused with a universally fixed runtime respiration rate.
+[BioSynCare](https://biosyncare.com/?utm_source=ttm_blog&utm_medium=referral&utm_campaign=post_text&utm_content=living-long-enough-to-reach-the-singularity) is an operating sensory-stimulation platform available through web, iOS, and Android. It combines structured sound, guided breathing, visual guidance, optional soundscapes, and AI-assisted personalization through Seraphony. People can choose prepared experiences or request sessions adapted to their goals and preferences. Breathing pacing is under user control; preset-level breathing intent should not be confused with a universally fixed runtime respiration rate.
 
 The programmatic design is real. The resulting health outcomes must be assessed separately.
 

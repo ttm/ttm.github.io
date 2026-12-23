@@ -168,7 +168,7 @@ Start at a low volume. Each clip lasts six seconds.
   <a href="{{ '/assets/sensory-stimulation/binaural-beat.wav' | relative_url }}">Download the stereo binaural beat (WAV)</a>
 </audio>
 
-The [generation script]({{ '/assets/sensory-stimulation/generate.py' | relative_url }}) adapts the [sensory stimulation example from `music` 2.3.0](https://github.com/ttm/music/blob/v2.3.0/examples/sensory_stimulation.py). To hear rhythmic sound layered with a breathing guide, play the [public BioSynCare preview](https://biosyncare.com/#landing-how-it-works).
+The [generation script]({{ '/assets/sensory-stimulation/generate.py' | relative_url }}) adapts the [sensory stimulation example from `music` 2.3.0](https://github.com/ttm/music/blob/v2.3.0/examples/sensory_stimulation.py). To hear rhythmic sound layered with a breathing guide, play the [public BioSynCare preview](https://biosyncare.com/?utm_source=ttm_blog&utm_medium=referral&utm_campaign=post_text&utm_content=sensory-stimulation#landing-how-it-works).
 
 ### 4.2 Visual Entrainment Methods
 

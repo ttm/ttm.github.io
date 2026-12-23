@@ -211,7 +211,7 @@ An intervention that changes arousal does not necessarily change worldview. A sh
 
 ## 8. Where BioSynCare and SSTIM fit
 
-This question intersects naturally with work I have been developing through [BioSynCare](https://biosyncare.com/) and the [SSTIM](https://w3id.org/sstim) ecosystem.
+This question intersects naturally with work I have been developing through [BioSynCare](https://biosyncare.com/?utm_source=ttm_blog&utm_medium=referral&utm_campaign=post_text&utm_content=the-sensory-side-of-an-open-ended-life) and the [SSTIM](https://w3id.org/sstim) ecosystem.
 
 **BioSynCare** combines real-time synthesized audio, rhythmic stimulation patterns, guided breathing, visual guidance, and optional soundscapes in sessions designed around different user goals. Its AI agent, **Seraphony**, is intended to help translate user intentions and context into tailored sessions.
 

@@ -107,8 +107,12 @@ app (`_includes/biosyncare-cta.html`). `biosyncare_cta: true` adds it to any oth
 `biosyncare_cta: false` removes it.
 
 Links to biosyncare.com carry UTM tags, so that BioSynCare's analytics can tell where visitors come from:
-`?utm_source=ttm_blog&utm_medium=referral&utm_campaign=<place>`. The campaigns in use are `post_cta` (the
-box, with the post's slug as `utm_content`), `homepage_projects`, `session_finder` and `seven_day_routine`.
+`?utm_source=ttm_blog&utm_medium=referral&utm_campaign=<place>`. The campaigns in use are:
+
+- `post_cta` for the box and `post_text` for links in a post's text, both with the post's slug as
+  `utm_content`;
+- `homepage_intro` and `homepage_projects` for the homepage;
+- `session_finder` and `seven_day_routine` for those two pages.
 
 The plans and prices are written in two files. When BioSynCare changes them, update both:
 
