@@ -112,7 +112,7 @@ Links to biosyncare.com carry UTM tags, so that BioSynCare's analytics can tell 
 - `post_cta` for the box and `post_text` for links in a post's text, both with the post's slug as
   `utm_content`;
 - `homepage_intro` and `homepage_projects` for the homepage;
-- `session_finder` and `seven_day_routine` for those two pages.
+- `session_finder`, `seven_day_routine` and `about` for those three pages.
 
 The plans and prices are written in two files. When BioSynCare changes them, update both:
 
