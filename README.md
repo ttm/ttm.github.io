@@ -127,9 +127,9 @@ discussion with the post's "Comment on GitHub" button, which opens GitHub's form
 link to the post and a hidden marker holding its source path. Later commenters join that discussion.
 Pages such as `about.md` have comments only if they set `comments: true`.
 
-The "Comments" workflow runs `scripts/comments.py` whenever a discussion or comment changes (and
-daily): it matches discussions to pages by the marker and writes `_data/comments.json`, then pushes
-it, and the site rebuilds a minute or two later.
+The "Comments" workflow runs `scripts/comments.py` whenever a discussion or comment changes, and
+"Comments daily" starts it once a day. It matches discussions to pages by the marker and writes
+`_data/comments.json`, then pushes it, and the site rebuilds a minute or two later.
 
 To moderate, hide (minimize) or delete the comment on GitHub, and it leaves the page too. A deleted
 comment goes within minutes. GitHub has no workflow event for hiding one, so that waits for the daily
@@ -149,9 +149,14 @@ GITHUB_TOKEN=$(gh auth token) python3 scripts/comments.py   # write _data/commen
 | Workflow | Runs | What it does |
 |----------|------|--------------|
 | Check posts | on pushes that touch `_posts/` | Converts `\(...\)` and `\[...\]` math to `$$...$$`. |
-| Comments | when a discussion or comment changes, and daily | Writes `_data/comments.json`. |
+| Comments | when a discussion or comment changes | Writes `_data/comments.json`. |
+| Comments daily | once a day | Starts "Comments", for changes that trigger nothing, such as hiding a comment. |
 | Render subtraction newsletter PNGs | on pushes that touch the three `assets/subtraction-*.svg` files | Renders them as 1920×1080 PNGs for a newsletter. |
 
-All three push their result to `master` as `github-actions[bot]`, so pull before you push. The site
-rebuilds after their pushes as it does after yours. GitHub starts the daily run late, by 8 hours on a
-typical day and sometimes by almost 24.
+All but "Comments daily" push their result to `master` as `github-actions[bot]`, so pull before you
+push. The site rebuilds after their pushes as it does after yours.
+
+GitHub starts the daily run late, by 8 hours on a typical day and sometimes by almost 24. It also
+disables workflows that have a schedule after 60 days without activity in the repository. That is why
+the daily run is separate: new comments keep appearing without it. To turn it back on, run
+`gh workflow enable "Comments daily"`.

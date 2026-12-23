@@ -24,7 +24,7 @@ jobs:
   math-delimiters:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: master
       - name: Convert \( \) and \[ \] math to $$...$$ and push the fix

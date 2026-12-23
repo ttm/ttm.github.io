@@ -7,18 +7,6 @@ Tasks marked **(Renato)** need Renato's decision or GitHub account. The others a
 
 ## Do next
 
-### Keep new comments working when the repository is quiet
-
-GitHub [disables scheduled workflows](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
-in a public repository after 60 days without activity. This one last went that long without a commit
-from August 2025 to October 2026 (423 days). The daily schedule sits in the same workflow that publishes
-new comments, so those may stop too: GitHub's documentation doesn't say whether the workflow's other
-triggers keep working.
-
-- Do: move `schedule` from `.github/workflows/comments.yml` to a small workflow of its own that runs
-  `gh workflow run Comments` (it needs `permissions: actions: write`).
-- Done when: a manual run of the new workflow starts "Comments", and `comments.yml` has no `schedule`.
-
 ### Test the comments once, end to end (Renato)
 
 Comments moved to GitHub Discussions on 23 October 2026. Nobody has posted one since, so the full path
@@ -27,15 +15,6 @@ has only been tested with made-up data.
 - Do: press "Comment on GitHub" under a post, add a line below the prefilled text, and submit it.
   Once it shows under the post, delete the discussion.
 - Done when: the comment appeared under the post within a few minutes and then disappeared again.
-
-### Update the GitHub Actions versions
-
-Workflow runs warn that `actions/checkout@v4` and `actions/setup-python@v5` target Node.js 20, which
-GitHub has deprecated. For now GitHub forces them to run on Node.js 24.
-
-- Do: change both to `@v7` in the three files in `.github/workflows/`. Version 7 runs on Node.js 24, and
-  its breaking changes don't affect these workflows.
-- Done when: a new run of each workflow shows no Node.js warning in `gh run view`.
 
 ### Fix dead links
 

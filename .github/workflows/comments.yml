@@ -1,8 +1,10 @@
 # Shows GitHub Discussions as comments under posts. A page's first commenter
 # starts its discussion from the page; scripts/comments.py writes all
 # comments to _data/comments.json, which _includes/comments.html renders.
-# This workflow runs it whenever a discussion or comment changes (and daily),
-# and pushes the result to master; the site then rebuilds.
+# This workflow runs it whenever a discussion or comment changes, and pushes
+# the result to master; the site then rebuilds. "Comments daily" also starts
+# it once a day. Keep the schedule there: GitHub disables workflows that have
+# one after 60 days without activity in the repository.
 name: Comments
 
 on:
@@ -13,8 +15,6 @@ on:
   push:
     branches: [master]
     paths: ["scripts/comments.py", ".github/workflows/comments.yml"]
-  schedule:
-    - cron: "23 5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -30,10 +30,10 @@ jobs:
   export:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: master
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: python -m pip install --quiet pyyaml==6.0.2
