@@ -8,7 +8,7 @@ published: true
 - Turtle applies the prefixes : only classes (properties included),
 but not to individuals:
 - Do Jena load remote data after startup? At startup it does, as in
-[this conf file][jenaconf], but afterwards I was unable to upload,
+this conf file (no longer online), but afterwards I was unable to upload,
 e.g. [this online rdf file][lalenialog2], to it although the same file
 can be sent to the remote jena system from my filesystem.
 - I would like to serve the same datasets through SparQL with and without
@@ -27,5 +27,4 @@ but I (strangely) did not find the foo namespace still.
 - Are the files being rendered in a good standard? Should we write the file
 with the named graph?
 
-[jenaconf]: https://github.com/ttm/percolation/blob/master/misc/configAuto.ttl
 [lalenialog2]: https://github.com/OpenLinkedSocialData/labMacambiraLaleniaLog2/blob/master/rdf/labMacambiraLaleniaLog2Translate.owl

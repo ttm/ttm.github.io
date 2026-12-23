@@ -98,7 +98,7 @@ Consider what happens when an expert looks at a complex graph. The image may con
 
 Now imagine designing sensory interfaces around that principle.
 
-[NASA's astronomical data sonifications](https://www.nasa.gov/data-sonifications/) translate measured properties from observatories into sound. These are not literal sounds traveling through space. They are mappings that make structures in complex data available through another sensory channel. [CERN's ATLAS experiment](https://atlas.cern/tags/sonification) has explored related approaches for particle-physics data.
+[NASA's astronomical data sonifications](https://www.nasa.gov/data-sonifications/) translate measured properties from observatories into sound. These are not literal sounds traveling through space. They are mappings that make structures in complex data available through another sensory channel. [CERN's ATLAS experiment](https://doi.org/10.22323/1.282.1042) has explored related approaches for particle-physics data.
 
 The important idea is not sound itself.
 
@@ -223,5 +223,5 @@ AI may give us a new opportunity to automate it at scale.
 - [Is Agent Code Less Maintainable Than Human Code?](https://arxiv.org/abs/2606.21804) (2026).
 - [Refactoring Runaway: Understanding and Mitigating Tangled Refactorings in Coding Agents for Issue Resolution](https://arxiv.org/abs/2605.22526) (2026).
 - [NASA Data Sonifications](https://www.nasa.gov/data-sonifications/).
-- [ATLAS Experiment at CERN: Sonification](https://atlas.cern/tags/sonification).
+- Hill, E. et al. (2017). [ATLAS data sonification: a new interface for musical expression](https://doi.org/10.22323/1.282.1042). *Proceedings of Science* (ICHEP 2016).
 - [OpenAI: Building Reliable Agents with Memory and Compaction](https://developers.openai.com/cookbook/examples/agents_sdk/building_reliable_agents_memory_compaction).

@@ -16,19 +16,6 @@ has only been tested with made-up data.
   Once it shows under the post, delete the discussion.
 - Done when: the comment appeared under the post within a few minutes and then disappeared again.
 
-### Fix dead links
-
-- `_posts/2026-11-03-the-next-intelligence-breakthrough-is-subtraction.md` links twice to
-  `https://atlas.cern/tags/sonification`, which is gone. CERN's record of the paper "ATLAS data
-  sonification" works: `https://cds.cern.ch/record/2201663`.
-- `_posts/2017-09-10-sbcm.markdown` links to `http://users.auth.gr/emilios/`, on a service the
-  university closed. Archived copy: `https://web.archive.org/web/20170526200201/http://users.auth.gr/emilios/`.
-- `_posts/2017-09-22-semantic.md` shows its first link as plain text, because the address is in square
-  brackets. Write `[OBO Foundry Principles](http://obofoundry.org/principles/fp-000-summary.html)`.
-- Three posts from December 2015 (`semantic-social-networks`, `sparql-endpoint-up-again` and
-  `semantic-web-issues`) link to files in `github.com/ttm/percolation/blob/master/` that no longer exist
-  and were never archived. Turn those links into plain text.
-
 ### Finish or hide "1etteratura" (Renato)
 
 `_posts/2024-08-14-1etteratura.md` has been online since August 2024 with only the heading "Heresies".

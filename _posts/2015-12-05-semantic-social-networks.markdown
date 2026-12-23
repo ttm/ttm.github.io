@@ -38,7 +38,7 @@ where often "relatesToFoo" is "relatesToBar" and ?i1 ?i2 ?l1 ?l2
 stand for both individual ids (?i1 and ?i2) and their names
 or nicks (?l1 ?l2, which are usually dispensable).
 These patterns are used alike for relationship and interaction networks
-as can be seen in [this implementation][sparqlscript].
+as can be seen in this implementation (no longer online).
 
 The semantic queries were executed pretty fast (~20ms),
 a good surprise probably because there was no reasoner involved.
@@ -67,4 +67,3 @@ Steps:
 [sched]: /doc/plan/2015/12/01/resume-doctorate.html
 [gh]:      https://github.com/OpenLinkedSocialData
 [fjena]:      https://jena.apache.org/documentation/serving_data/
-[sparqlscript]:      https://github.com/ttm/percolation/blob/master/tests/makeBasicStructs.py
