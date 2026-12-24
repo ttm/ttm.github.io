@@ -30,11 +30,6 @@ mention each other, and the site's repository has a newer article, dated 12 Dece
 note at the top of the post that points to both. Decide whether Orthopolity also gets a card in
 `_data/projects.yml`.
 
-### Mark the Lappis slides as Portuguese
-
-The slides in `_posts/2018-10-06-lappis-presentation.md` are in Portuguese, but the homepage lists them
-like an English post. Add `lang: pt` to the front matter.
-
 ## Clean up
 
 ### Merge or delete `_posts/cr.md` (Renato)
